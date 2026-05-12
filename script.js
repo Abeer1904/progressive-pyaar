@@ -20,9 +20,9 @@ document.getElementById('hamburger').addEventListener('click', () => {
     : {
         display: 'flex', flexDirection: 'column',
         position: 'fixed', top: '58px', left: '0', right: '0',
-        background: 'rgba(218,10,10,0.98)',
+        background: 'rgba(255,255,255,0.98)',
         padding: '1.5rem 2rem', gap: '1.25rem',
-        borderBottom: '1px solid rgba(250,243,51,0.30)', zIndex: '99'
+        borderBottom: '1px solid rgba(190,25,24,0.18)', zIndex: '99'
       }
   );
 });
